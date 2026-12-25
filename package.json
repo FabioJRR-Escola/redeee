@@ -1,0 +1,1 @@
+{"name":"social-network","private":true,"packageManager":"pnpm@9.15.0","scripts":{"dev":"pnpm --filter web dev","build":"pnpm --filter web build","test":"vitest run","typecheck":"pnpm --filter web typecheck"},"devDependencies":{"vitest":"^3.0.0","typescript":"^5.7.0"},"dependencies":{"zod":"^3.24.0"}}
